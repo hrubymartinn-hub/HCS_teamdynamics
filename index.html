@@ -74,6 +74,10 @@ body{background:var(--bg0)}
 .gfoot .fb b{font-stretch:72%;font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase}
 .gfoot .fb span{color:#e9cbd4}
 @media(max-width:480px){.gol{gap:10px;font-size:11.5px;letter-spacing:.15em}.gol i{width:18px}}
+/* nižší okna (notebooky se zvětšením, telefony): hlavička se zmenší, aby formulář i tlačítko zůstaly vidět bez posouvání */
+@media(max-height:820px){.gm{padding-top:clamp(20px,6vw,36px);gap:22px}.ghero{gap:12px}.ghero .slogo{width:clamp(52px,8vw,68px)}.gwm{width:min(84vw,470px)}}
+@media(max-height:700px){.gm{padding-top:clamp(16px,6vw,22px);gap:18px}.ghero{gap:9px}.ghero .slogo{width:clamp(44px,8vw,50px)}.gwm{width:min(78vw,400px)}}
+@media(max-height:580px){.gm{padding-top:16px;gap:14px}.ghero{gap:7px}.ghero .slogo{width:40px}.gwm{width:min(70vw,320px)}.gol{font-size:11.5px;letter-spacing:.16em}}
 </style>
 </head>
 <body>
