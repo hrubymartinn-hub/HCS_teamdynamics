@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!--
+  Týmová dynamika HC Sparta. Interní nástroj HC Sparta Praha.
+  © 2026 HC Sparta Praha a Martin Hrubý. Všechna práva vyhrazena.
+  Bez předchozího písemného souhlasu není dovoleno nástroj ani jeho části používat, kopírovat ani šířit mimo HC Sparta Praha.
+-->
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Týmová dynamika HC Sparta</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23111317'/%3E%3Cpath transform='translate(13 13.1) scale(.0936)' fill='%23fff' d='M313.23%2086.53L328.9%20110.22C329.4%20110.85%20330.17%20111.22%20331%20111.22L403.41%20111.22C404.88%20111.22%20406.08%20110.03%20406.08%20108.55L406.08%202.66C406.08%201.19%20404.88%200%20403.41%200L310.93%200C310.11%200%20309.36%200.36%20308.84%200.98L290.7%2022.93L277.26%201.27C276.77%200.49%20275.91%200%20274.97%200L71.18%200C70.56%200%2069.94%200.23%2069.45%200.62L0.96%2056.79C0.34%2057.3%200%2058.05%200%2058.84L0%20180.7C0%20181.43%200.3%20182.13%200.85%20182.64L63.64%20240.64C64.15%20241.09%2064.79%20241.36%2065.48%20241.36L309.55%20241.36L309.55%20317.15L92.94%20317.15L77.27%20290.9C76.78%20290.22%2075.96%20289.81%2075.1%20289.81L2.69%20289.81C1.2%20289.81%200%20291%200%20292.48L0%20400.78C0%20402.25%201.2%20403.44%202.69%20403.44L95.17%20403.44C95.97%20403.44%2096.73%20403.08%2097.25%20402.46L115.4%20380.52L128.83%20402.17C129.32%20402.96%20130.19%20403.44%20131.12%20403.44L334.91%20403.44C335.54%20403.44%20336.14%20403.22%20336.62%20402.82L405.12%20346.66C405.73%20346.15%20406.08%20345.4%20406.08%20344.61L406.08%20220.17C406.08%20219.46%20405.82%20218.8%20405.32%20218.3L342.53%20155.18C342.03%20154.66%20341.34%20154.38%20340.62%20154.38L96.65%20154.38L96.65%2086.53ZM%20313.23%2086.53'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style id="gatecss">
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101216);--ink:light-dark(#14161a,#eef0f3);--mut:light-dark(#59606a,#a4acb7);--line:light-dark(#dfe2e6,#2b3039);--pan:light-dark(#f3f4f6,#171a20);--bad:light-dark(#b90f20,#ff8590);--focus:light-dark(#1e3f8c,#94b4ff);--ff:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.55 var(--ff)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.gw{width:100%;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.gh{border-bottom:1px solid var(--line)}
+.gh .gw{display:flex;align-items:center;gap:10px;min-height:60px;font-stretch:112%;font-weight:800;font-size:18px}
+.gh em{font-style:normal;color:var(--mut)}
+.slogo{width:26px;height:26px;flex:none;fill:currentColor}
+.gm{flex:1;display:grid;place-items:center;padding:clamp(24px,6vw,72px) max(5vw,16px);background:radial-gradient(60% 80% at 0 0,color-mix(in srgb,#d7192d 9%,transparent),transparent 70%),radial-gradient(60% 80% at 100% 0,color-mix(in srgb,#f5b800 13%,transparent),transparent 70%),radial-gradient(60% 80% at 100% 100%,color-mix(in srgb,#12804a 9%,transparent),transparent 70%),radial-gradient(60% 80% at 0 100%,color-mix(in srgb,#1e3f8c 9%,transparent),transparent 70%)}
+.gc{position:relative;width:min(100%,440px);padding:30px 28px 26px;border-radius:22px;background:var(--bg);box-shadow:0 0 0 1px var(--line),0 24px 60px -30px rgba(0,0,0,.35);overflow:hidden}
+.gc::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#d7192d 0 25%,#f5b800 0 50%,#12804a 0 75%,#1e3f8c 0)}
+.gc h1{font-stretch:118%;font-weight:800;font-size:28px;line-height:1.08;letter-spacing:-.015em;margin:4px 0 8px}
+.gc p{margin:0 0 14px}
+.gc .lead{color:var(--mut)}
+.gf{margin:0 0 14px}
+.gf label{display:block;font-weight:650;font-size:14px;margin-bottom:4px}
+.gf input{width:100%;min-height:48px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:16px var(--ff)}
+.gf input:disabled{background:var(--pan);color:var(--mut)}
+.gf small{display:block;margin-top:4px;color:var(--mut);font-size:13.5px}
+.gb{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:50px;padding:0 20px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font:700 16px var(--ff);cursor:pointer}
+.gb:disabled{opacity:.5;cursor:default}
+.gmsg{min-height:1.5em;margin:10px 0 0!important;color:var(--bad);font-weight:650;font-size:15px}
+.gnote{margin:14px 0 0!important;font-size:13.5px;color:var(--mut)}
+.gchk{display:flex;align-items:center;gap:8px;margin:-4px 0 14px;font-size:14px}
+.gfoot{background:#111317;color:#b9c0c9;font-size:13.5px;line-height:1.5;padding:24px 0}
+.gfoot .gw{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px clamp(24px,6vw,72px);align-items:start}
+.gfoot .fb{display:flex;align-items:center;gap:12px;color:#e9ebee}
+.gfoot .fb .slogo{width:40px;height:40px;fill:#fff}
+.gfoot .fb b{display:block;font-stretch:112%;font-weight:800;font-size:16px;line-height:1.25}
+.gfoot .fb span{font-size:13.5px;color:#aab1bb}
+.gfoot p{margin:0 0 6px;max-width:86ch}
+@media(max-width:760px){.gfoot .gw{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div id="gate">
+  <header class="gh"><div class="gw"><svg class="slogo" viewBox="0 0 406.08 403.44" aria-hidden="true"><path d="M313.23 86.53L328.9 110.22C329.4 110.85 330.17 111.22 331 111.22L403.41 111.22C404.88 111.22 406.08 110.03 406.08 108.55L406.08 2.66C406.08 1.19 404.88 0 403.41 0L310.93 0C310.11 0 309.36 0.36 308.84 0.98L290.7 22.93L277.26 1.27C276.77 0.49 275.91 0 274.97 0L71.18 0C70.56 0 69.94 0.23 69.45 0.62L0.96 56.79C0.34 57.3 0 58.05 0 58.84L0 180.7C0 181.43 0.3 182.13 0.85 182.64L63.64 240.64C64.15 241.09 64.79 241.36 65.48 241.36L309.55 241.36L309.55 317.15L92.94 317.15L77.27 290.9C76.78 290.22 75.96 289.81 75.1 289.81L2.69 289.81C1.2 289.81 0 291 0 292.48L0 400.78C0 402.25 1.2 403.44 2.69 403.44L95.17 403.44C95.97 403.44 96.73 403.08 97.25 402.46L115.4 380.52L128.83 402.17C129.32 402.96 130.19 403.44 131.12 403.44L334.91 403.44C335.54 403.44 336.14 403.22 336.62 402.82L405.12 346.66C405.73 346.15 406.08 345.4 406.08 344.61L406.08 220.17C406.08 219.46 405.82 218.8 405.32 218.3L342.53 155.18C342.03 154.66 341.34 154.38 340.62 154.38L96.65 154.38L96.65 86.53ZM 313.23 86.53"/></svg><span>Týmová dynamika <em>HC Sparta</em></span></div></header>
+  <main class="gm"><div class="gc" id="gc"><h1>Týmová dynamika</h1><p class="lead" id="gwait">Ověřuju přihlášení…</p><noscript><p>Tenhle nástroj potřebuje zapnutý JavaScript.</p></noscript></div></main>
+  <footer class="gfoot"><div class="gw">
+    <div class="fb"><svg class="slogo" viewBox="0 0 406.08 403.44" aria-hidden="true"><path d="M313.23 86.53L328.9 110.22C329.4 110.85 330.17 111.22 331 111.22L403.41 111.22C404.88 111.22 406.08 110.03 406.08 108.55L406.08 2.66C406.08 1.19 404.88 0 403.41 0L310.93 0C310.11 0 309.36 0.36 308.84 0.98L290.7 22.93L277.26 1.27C276.77 0.49 275.91 0 274.97 0L71.18 0C70.56 0 69.94 0.23 69.45 0.62L0.96 56.79C0.34 57.3 0 58.05 0 58.84L0 180.7C0 181.43 0.3 182.13 0.85 182.64L63.64 240.64C64.15 241.09 64.79 241.36 65.48 241.36L309.55 241.36L309.55 317.15L92.94 317.15L77.27 290.9C76.78 290.22 75.96 289.81 75.1 289.81L2.69 289.81C1.2 289.81 0 291 0 292.48L0 400.78C0 402.25 1.2 403.44 2.69 403.44L95.17 403.44C95.97 403.44 96.73 403.08 97.25 402.46L115.4 380.52L128.83 402.17C129.32 402.96 130.19 403.44 131.12 403.44L334.91 403.44C335.54 403.44 336.14 403.22 336.62 402.82L405.12 346.66C405.73 346.15 406.08 345.4 406.08 344.61L406.08 220.17C406.08 219.46 405.82 218.8 405.32 218.3L342.53 155.18C342.03 154.66 341.34 154.38 340.62 154.38L96.65 154.38L96.65 86.53ZM 313.23 86.53"/></svg><div><b>Týmová dynamika HC Sparta</b><span>Interní nástroj HC Sparta Praha</span></div></div>
+    <div><p>Slouží výhradně lidem z HC Sparta Praha a jejich spolupráci. Není určený k používání mimo klub.</p>
+    <p>© 2026 HC Sparta Praha a Martin Hrubý. Všechna práva vyhrazena. Obsah, texty, zpracování metodiky i vizuální podoba nástroje jsou chráněné autorským právem. Bez předchozího písemného souhlasu je není dovoleno používat, kopírovat ani šířit mimo HC Sparta Praha.</p></div>
+  </div></footer>
+</div>
+<script type="module">
+const CFG={"apiKey": "AIzaSyAGK1BaE3l6ZDMxbme5vIsKkmWL85dW-Io", "authDomain": "hcsteamdynamics.firebaseapp.com", "projectId": "hcsteamdynamics", "storageBucket": "hcsteamdynamics.firebasestorage.app", "messagingSenderId": "663420590401", "appId": "1:663420590401:web:8955e6bea2554267d5a9c0"},ENV='hcs',PUB={"x": "PluGl6wcMNez1kAtah0SWXwa6rexQ-0k_NdnIt72pa8", "y": "GdwBh6GFzEmvhxiuQPGGBIuyjFez0FORTeLBxDG7xpk"},VER='a1f45ea388',BASE='https://www.gstatic.com/firebasejs/10.12.2/';
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const card=h=>{$('#gc').innerHTML=h};
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const hash=async pw=>hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(`td|${ENV}|${pw}`)));
+const device=()=>{const u=navigator.userAgent,os=/iPhone/.test(u)?'iPhone':/iPad/.test(u)?'iPad':/Android/.test(u)?'Android':/Mac OS X/.test(u)?'Mac':/Windows/.test(u)?'Windows':/Linux/.test(u)?'Linux':'jiné',br=/Edg\//.test(u)?'Edge':/OPR\//.test(u)?'Opera':/Firefox\//.test(u)?'Firefox':/CriOS|Chrome\//.test(u)?'Chrome':/Safari\//.test(u)?'Safari':'prohlížeč';return os+' · '+br};
+const mailOk=m=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m);
+let A,Au,F,db,auth,uid,me=null;
+const D=(c,id)=>F.doc(db,'prostredi',ENV,c,id),C=c=>F.collection(db,'prostredi',ENV,c);
+const denied=e=>e&&(e.code==='permission-denied'||/permission/i.test(e.message||''));
+
+async function boot(){
+  if(!(window.crypto&&crypto.subtle)){card('<h1>Tenhle prohlížeč nestačí</h1><p>Otevři prosím nástroj v aktuální verzi Chromu, Safari, Edge nebo Firefoxu.</p>');return}
+  try{[A,Au,F]=await Promise.race([Promise.all([import(BASE+'firebase-app.js'),import(BASE+'firebase-auth.js'),import(BASE+'firebase-firestore.js')]),new Promise((_,r)=>setTimeout(()=>r(new Error('timeout')),15000))]);
+    const app=A.initializeApp(CFG);db=F.initializeFirestore(app,{ignoreUndefinedProperties:true});auth=Au.getAuth(app);
+    await auth.authStateReady();uid=(auth.currentUser||(await Au.signInAnonymously(auth)).user).uid}
+  catch(e){offline();return}
+  const m=/^#setup=([A-Za-z0-9_-]{40,50})$/.exec(location.hash);
+  try{const s=await F.getDoc(D('clenove',uid));me=s.exists()?s.data():null}catch(e){if(!denied(e)){offline();return}}
+  if(m){showSetup(m[1]);return}
+  if(me){const d=await key();if(d){enter(d,false);return}showLogin('Heslo se změnilo. Zadej prosím nové.');return}
+  showLogin('');
+}
+function offline(){card('<h1>Nejde se připojit</h1><p>Nepodařilo se spojit s databází. Zkontroluj připojení a načti stránku znovu.</p><button type="button" class="gb" onclick="location.reload()">Načíst znovu</button>')}
+async function key(){try{const s=await F.getDoc(D('nastaveni','klic'));return s.exists()?s.data().d:null}catch(e){return null}}
+
+function showLogin(note){
+  card(`<h1>Přihlášení</h1><p class="lead">Interní nástroj HC Sparta Praha. Přihlas se e-mailem a heslem, které jsi dostal s odkazem.</p>
+  <form id="gform" novalidate><div class="gf"><label for="gmail">E-mail</label><input id="gmail" type="email" autocomplete="email" inputmode="email" required ${me?`value="${esc(me.email)}" disabled`:''}></div>
+  <div class="gf"><label for="gpw">Heslo</label><input id="gpw" type="password" autocomplete="current-password" required></div>
+  <button type="submit" class="gb" id="gsub">Přihlásit se</button><p class="gmsg" id="gmsg" role="alert">${esc(note)}</p></form>
+  <p class="gnote">Přihlášení se zaznamenává: e-mail, čas a zařízení. Záznam vidí jen správce. Na e-mail nic neposíláme.</p>`);
+  $('#gform').addEventListener('submit',login);(me?$('#gpw'):$('#gmail')).focus();
+}
+async function login(ev){
+  ev.preventDefault();const msg=$('#gmsg'),sub=$('#gsub'),mail=me?me.email:$('#gmail').value.trim(),pw=$('#gpw').value;
+  if(!mailOk(mail)){msg.textContent='Doplň e-mail.';$('#gmail').focus();return}
+  if(!pw){msg.textContent='Doplň heslo.';$('#gpw').focus();return}
+  sub.disabled=true;msg.textContent='';
+  try{const h=await hash(pw);
+    if(me)await F.updateDoc(D('clenove',uid),{h,naposledy:F.serverTimestamp(),n:F.increment(1),zar:device()});
+    else await F.setDoc(D('clenove',uid),{h,email:mail.slice(0,120),od:F.serverTimestamp(),naposledy:F.serverTimestamp(),n:1,zar:device(),dok:''});
+    const d=await key();if(!d)throw {code:'permission-denied'};
+    me=me||{email:mail};enter(d,true)}
+  catch(e){sub.disabled=false;msg.textContent=denied(e)?'Heslo nesedí. Zkus to znovu, nebo si o aktuální heslo napiš správci.':'Přihlášení se nepodařilo. Zkontroluj připojení a zkus to znovu.'}
+}
+function showSetup(d){
+  card(`<h1>První nastavení</h1><p class="lead">Nastav dvě hesla. Heslo pro kolegy pošleš s odkazem. Heslo správce si nech pro sebe, odemyká přidávání lidí a správu.</p>
+  <form id="gform" novalidate><div class="gf"><label for="gmail">Tvůj e-mail</label><input id="gmail" type="email" autocomplete="email" required ${me?`value="${esc(me.email)}" disabled`:''}></div>
+  <div class="gf"><label for="gpc">Heslo pro kolegy</label><input id="gpc" type="password" autocomplete="new-password" required><small>Aspoň 8 znaků.</small></div>
+  <div class="gf"><label for="gps">Heslo správce</label><input id="gps" type="password" autocomplete="new-password" required><small>Aspoň 10 znaků, jiné než pro kolegy.</small></div>
+  <label class="gchk"><input type="checkbox" id="gshow"> Zobrazit hesla</label>
+  <button type="submit" class="gb" id="gsub">Uložit a otevřít nástroj</button><p class="gmsg" id="gmsg" role="alert"></p></form>`);
+  $('#gshow').addEventListener('change',e=>{$('#gpc').type=$('#gps').type=e.target.checked?'text':'password'});
+  $('#gform').addEventListener('submit',async ev=>{ev.preventDefault();const msg=$('#gmsg'),sub=$('#gsub'),mail=me?me.email:$('#gmail').value.trim(),pc=$('#gpc').value,ps=$('#gps').value;
+    if(!mailOk(mail)){msg.textContent='Doplň e-mail.';return}
+    if(pc.length<8){msg.textContent='Heslo pro kolegy má mít aspoň 8 znaků.';return}
+    if(ps.length<10){msg.textContent='Heslo správce má mít aspoň 10 znaků.';return}
+    if(pc===ps){msg.textContent='Hesla musí být různá.';return}
+    sub.disabled=true;msg.textContent='';
+    try{const [hc,hs]=await Promise.all([hash(pc),hash(ps)]),b=F.writeBatch(db);
+      b.set(D('nastaveni','kody'),{clen:hc,spravce:hs});b.set(D('nastaveni','klic'),{d});
+      if(me)b.update(D('clenove',uid),{h:hs,naposledy:F.serverTimestamp(),n:F.increment(1),zar:device()});
+      else b.set(D('clenove',uid),{h:hs,email:mail.slice(0,120),od:F.serverTimestamp(),naposledy:F.serverTimestamp(),n:1,zar:device(),dok:''});
+      await b.commit();me=me||{email:mail};history.replaceState(null,'',location.pathname+location.search);enter(d,true)}
+    catch(e){sub.disabled=false;if(denied(e)){history.replaceState(null,'',location.pathname+location.search);showLogin('Nastavení neprošlo. Buď už proběhlo (pak se přihlas heslem správce), nebo databáze ještě nemá nová pravidla.')}else msg.textContent='Uložení se nepodařilo. Zkontroluj připojení a zkus to znovu.'}});
+  (me?$('#gpc'):$('#gmail')).focus();
+}
+async function openApp(d){
+  const r=await fetch('app.enc?v='+VER,{cache:'no-store'});if(!r.ok)throw new Error('app');
+  const buf=new Uint8Array(await r.arrayBuffer()),S=crypto.subtle,ec={name:'ECDH',namedCurve:'P-256'};
+  const priv=await S.importKey('jwk',{kty:'EC',crv:'P-256',x:PUB.x,y:PUB.y,d,ext:true},ec,false,['deriveBits']);
+  const eph=await S.importKey('raw',buf.slice(4,69),ec,false,[]);
+  const hk=await S.importKey('raw',await S.deriveBits({name:'ECDH',public:eph},priv,256),'HKDF',false,['deriveKey']);
+  const k=await S.deriveKey({name:'HKDF',hash:'SHA-256',salt:buf.slice(69,85),info:new TextEncoder().encode('td-app-v1')},hk,{name:'AES-GCM',length:256},false,['decrypt']);
+  return JSON.parse(new TextDecoder().decode(await S.decrypt({name:'AES-GCM',iv:buf.slice(85,97)},k,buf.slice(97))));
+}
+async function enter(d,fresh){
+  card('<h1>Týmová dynamika</h1><p class="lead">Otevírám nástroj…</p>');
+  let p;try{p=await openApp(d)}catch(e){card('<h1>Nástroj se nepodařilo otevřít</h1><p>Načti stránku znovu. Kdyby to nepomohlo, napiš správci.</p><button type="button" class="gb" onclick="location.reload()">Načíst znovu</button>');return}
+  let role='clen';try{await F.getDoc(D('nastaveni','kody'));role='spravce'}catch(e){}
+  if(!fresh&&!sessionStorage.getItem('td_seen'))F.updateDoc(D('clenove',uid),{naposledy:F.serverTimestamp(),n:F.increment(1),zar:device()}).catch(()=>{});
+  try{sessionStorage.setItem('td_seen','1')}catch(e){}
+  window.TDX={A,F,db,env:ENV,uid,role,email:me.email,doc:D,col:C,hash,logout:async()=>{try{await Au.signOut(auth)}catch(e){}try{sessionStorage.removeItem('td_seen')}catch(e){}location.reload()}};
+  const st=document.createElement('style');st.textContent=p.css;document.head.appendChild(st);$('#gatecss').remove();
+  document.body.innerHTML=p.body;
+  const sc=document.createElement('script');sc.textContent=p.js;document.body.appendChild(sc);
+}
+boot();
+</script>
+</body>
+</html>
